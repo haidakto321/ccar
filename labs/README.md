@@ -60,7 +60,7 @@ python -m lab1_loop.loop wrong-text
 - `TODO` in a lab file = your part. The script raises `NotImplementedError` until you fill it.
 - `common/` holds the **reference answers** (the loop, tool descriptions, structured errors). Open it **after** you try.
 - `common/fake_db.py` is the fake backend. `fake_db.reset()` gives clean data for each run.
-- Each lab README ends with a **Log** table. Fill it. Anything that surprised you goes into `CCAR-F-NOTES.md` section 10, like a mock-test mistake.
+- Each lab README ends with a **Log** table. Fill it. Anything that surprised you goes into `ccar-f/CCAR-F-NOTES.md` section 10, like a mock-test mistake.
 - Models are probabilistic: run each wrong mode 2-3 times before you decide what it does.
 
 ## Lab 0 - Claude Code configuration (no code to write)

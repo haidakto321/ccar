@@ -880,7 +880,7 @@ def build_request(system_prompt, case_facts, turns, new_question):
 
 Guide khuyên làm 4 bài. Mỗi bài phủ 2-3 domain. Agent SDK có Python + TypeScript (chưa có Java) => làm bằng **Python** cho nhanh *(Claude)*.
 
-🧪 **Code sẵn:** [labs/README.md](labs/README.md) - 7 lab (làm sai trước, xem lỗi, rồi làm đúng). Lab 1-4 + 5 = Ex 1, lab 0 = Ex 2, lab 6 = Ex 3, lab 7 = Ex 4.
+🧪 **Code sẵn:** [labs/README.md](../labs/README.md) - 7 lab (làm sai trước, xem lỗi, rồi làm đúng). Lab 1-4 + 5 = Ex 1, lab 0 = Ex 2, lab 6 = Ex 3, lab 7 = Ex 4.
 
 **Ex 1 - Support agent có escalation** (D1, D2, D5) => Scenario 1
 - [ ] 3-4 MCP tool, có **2 tool gần giống nhau** cần description kỹ

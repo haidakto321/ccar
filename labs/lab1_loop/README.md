@@ -35,4 +35,4 @@ A turn cap is OK only as a **safety net**, never as the main stop signal.
 | wrong-turns | | |
 | right | | |
 
-Surprise? Add it to `CCAR-F-NOTES.md` section 10.
+Surprise? Add it to `ccar-f/CCAR-F-NOTES.md` section 10.
